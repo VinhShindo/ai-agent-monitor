@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-03-28T15:38:24.625376+00:00",
+  "overall_passed": true,
+  "thresholds": {
+    "min_routing_accuracy": 0.85,
+    "min_keyword_coverage": 0.95,
+    "max_p95_latency_ms": 5.0,
+    "min_per_agent_accuracy": 0.8,
+    "max_accuracy_drop": 0.03,
+    "max_coverage_drop": 0.03
+  },
+  "gates": [
+    {
+      "name": "langgraph_migration_verifier",
+      "passed": true,
+      "actual": "exit_code=0",
+      "target": "exit_code=0"
+    },
+    {
+      "name": "side_effect_guard_verifier",
+      "passed": true,
+      "actual": "exit_code=0",
+      "target": "exit_code=0"
+    },
+    {
+      "name": "routing_accuracy",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.850000"
+    },
+    {
+      "name": "keyword_coverage",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.950000"
+    },
+    {
+      "name": "routing_p95_latency_ms",
+      "passed": true,
+      "actual": "0.030353",
+      "target": "<=5.000000"
+    },
+    {
+      "name": "per_agent_accuracy:academic",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:analytics",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:assessment",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:class_insights",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:content",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:general",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:rag",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:schedule",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "per_agent_accuracy:zalo_agent",
+      "passed": true,
+      "actual": "1.000000",
+      "target": ">=0.800000"
+    },
+    {
+      "name": "routing_accuracy_regression",
+      "passed": true,
+      "actual": "drop=0.000000",
+      "target": "drop<=0.030000"
+    },
+    {
+      "name": "routing_coverage_regression",
+      "passed": true,
+      "actual": "drop=0.000000",
+      "target": "drop<=0.030000"
+    }
+  ],
+  "baseline_file": "/hdd3/speech_project/vietlv/datn/FullDATN/NCKH2026/backend/benchmarks/baseline_routing_benchmark.json",
+  "benchmark_output": "benchmarks/latest_routing_benchmark_gate.json",
+  "benchmark_summary": {
+    "total_cases": 27,
+    "correct": 27,
+    "accuracy": 1.0,
+    "coverage": 1.0,
+    "p95_latency_ms": 0.030352966859936714
+  },
+  "baseline_summary": {
+    "accuracy": 1.0,
+    "coverage": 1.0,
+    "accuracy_drop": 0.0,
+    "coverage_drop": 0.0
+  }
+}

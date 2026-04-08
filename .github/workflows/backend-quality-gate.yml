@@ -1,0 +1,83 @@
+name: Backend Quality Gate
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-quality-gate.yml"
+  pull_request:
+    branches: [main, master]
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-quality-gate.yml"
+  workflow_dispatch:
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Run Backend Quality Gate
+        working-directory: backend
+        run: |
+          python quality_gate.py \
+            --min-routing-accuracy 0.85 \
+            --min-keyword-coverage 0.95 \
+            --min-per-agent-accuracy 0.80 \
+            --max-p95-latency-ms 5.0 \
+            --baseline-file benchmarks/baseline_routing_benchmark.json \
+            --max-accuracy-drop 0.03 \
+            --max-coverage-drop 0.03 \
+            --report benchmarks/latest_quality_gate_report_ci.json \
+            --benchmark-output benchmarks/latest_routing_benchmark_ci.json
+
+      - name: Publish Quality Summary
+        if: always()
+        working-directory: backend
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          report_path = Path("benchmarks/latest_quality_gate_report_ci.json")
+          if not report_path.exists():
+              print("## Backend Quality Gate")
+              print("Report file missing.")
+              raise SystemExit(0)
+
+          report = json.loads(report_path.read_text(encoding="utf-8"))
+          overall = report.get("overall_passed")
+          print("## Backend Quality Gate")
+          print(f"Overall passed: **{overall}**")
+          print("")
+          print("| Gate | Passed | Actual | Target |")
+          print("|---|---|---|---|")
+          for gate in report.get("gates", []):
+              print(f"| {gate.get('name')} | {gate.get('passed')} | {gate.get('actual')} | {gate.get('target')} |")
+          print("")
+          benchmark = report.get("benchmark_summary", {})
+          print("- Total cases:", benchmark.get("total_cases"))
+          print("- Accuracy:", benchmark.get("accuracy"))
+          print("- Coverage:", benchmark.get("coverage"))
+          print("- p95 latency (ms):", benchmark.get("p95_latency_ms"))
+          PY
+
+      - name: Upload Quality Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-quality-gate-reports
+          path: |
+            backend/benchmarks/latest_quality_gate_report_ci.json
+            backend/benchmarks/latest_routing_benchmark_ci.json
+            backend/benchmarks/baseline_routing_benchmark.json

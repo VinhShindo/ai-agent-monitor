@@ -1,0 +1,336 @@
+{
+  "generated_at": "2026-03-28T15:17:05.266888+00:00",
+  "total_cases": 27,
+  "correct": 27,
+  "classified": 27,
+  "accuracy": 1.0,
+  "coverage": 1.0,
+  "accuracy_on_classified": 1.0,
+  "latency_ms": {
+    "mean": 0.02098199911415577,
+    "p50": 0.02113205846399069,
+    "p95": 0.027126981876790524,
+    "max": 0.027284957468509674
+  },
+  "per_agent": {
+    "academic": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "analytics": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "assessment": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "class_insights": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "content": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "general": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "rag": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "schedule": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "zalo_agent": {
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    }
+  },
+  "confusion": {
+    "rag": {
+      "rag": 3
+    },
+    "academic": {
+      "academic": 3
+    },
+    "analytics": {
+      "analytics": 3
+    },
+    "schedule": {
+      "schedule": 3
+    },
+    "content": {
+      "content": 3
+    },
+    "assessment": {
+      "assessment": 3
+    },
+    "class_insights": {
+      "class_insights": 3
+    },
+    "general": {
+      "general": 3
+    },
+    "zalo_agent": {
+      "zalo_agent": 3
+    }
+  },
+  "cases": [
+    {
+      "id": "RB-001",
+      "expected": "rag",
+      "predicted": "rag",
+      "keyword_score": 3,
+      "latency_ms": 0.027285,
+      "correct": true,
+      "query": "Cho em upload file tai lieu Python"
+    },
+    {
+      "id": "RB-002",
+      "expected": "rag",
+      "predicted": "rag",
+      "keyword_score": 1,
+      "latency_ms": 0.022953,
+      "correct": true,
+      "query": "Quy che hoc vu nam 2026 la gi"
+    },
+    {
+      "id": "RB-003",
+      "expected": "rag",
+      "predicted": "rag",
+      "keyword_score": 1,
+      "latency_ms": 0.020311,
+      "correct": true,
+      "query": "Tim tai lieu ve thuat toan"
+    },
+    {
+      "id": "RB-004",
+      "expected": "academic",
+      "predicted": "academic",
+      "keyword_score": 3,
+      "latency_ms": 0.019838,
+      "correct": true,
+      "query": "Lam sao de dang ky mon hoc"
+    },
+    {
+      "id": "RB-005",
+      "expected": "academic",
+      "predicted": "academic",
+      "keyword_score": 1,
+      "latency_ms": 0.021342,
+      "correct": true,
+      "query": "Mon nay co tien quyet gi khong"
+    },
+    {
+      "id": "RB-006",
+      "expected": "academic",
+      "predicted": "academic",
+      "keyword_score": 3,
+      "latency_ms": 0.027127,
+      "correct": true,
+      "query": "Toi con thieu bao nhieu tin chi de tot nghiep"
+    },
+    {
+      "id": "RB-007",
+      "expected": "analytics",
+      "predicted": "analytics",
+      "keyword_score": 1,
+      "latency_ms": 0.021901,
+      "correct": true,
+      "query": "GPA cua toi hien tai la bao nhieu"
+    },
+    {
+      "id": "RB-008",
+      "expected": "analytics",
+      "predicted": "analytics",
+      "keyword_score": 3,
+      "latency_ms": 0.021132,
+      "correct": true,
+      "query": "Phan tich ket qua hoc tap ky nay"
+    },
+    {
+      "id": "RB-009",
+      "expected": "analytics",
+      "predicted": "analytics",
+      "keyword_score": 3,
+      "latency_ms": 0.020909,
+      "correct": true,
+      "query": "Du doan nguy co rot mon cua toi"
+    },
+    {
+      "id": "RB-010",
+      "expected": "schedule",
+      "predicted": "schedule",
+      "keyword_score": 1,
+      "latency_ms": 0.017664,
+      "correct": true,
+      "query": "Cho toi xem tkb tuan nay"
+    },
+    {
+      "id": "RB-011",
+      "expected": "schedule",
+      "predicted": "schedule",
+      "keyword_score": 1,
+      "latency_ms": 0.02117,
+      "correct": true,
+      "query": "Kiem tra trung lich giua hai mon"
+    },
+    {
+      "id": "RB-012",
+      "expected": "schedule",
+      "predicted": "schedule",
+      "keyword_score": 1,
+      "latency_ms": 0.018812,
+      "correct": true,
+      "query": "Lich thi cuoi ky cua toi"
+    },
+    {
+      "id": "RB-013",
+      "expected": "content",
+      "predicted": "content",
+      "keyword_score": 3,
+      "latency_ms": 0.019072,
+      "correct": true,
+      "query": "Thiet ke slide bai giang OOP"
+    },
+    {
+      "id": "RB-014",
+      "expected": "content",
+      "predicted": "content",
+      "keyword_score": 2,
+      "latency_ms": 0.022786,
+      "correct": true,
+      "query": "Soan giao an cho buoi hoc tuan nay"
+    },
+    {
+      "id": "RB-015",
+      "expected": "content",
+      "predicted": "content",
+      "keyword_score": 3,
+      "latency_ms": 0.021128,
+      "correct": true,
+      "query": "Tao hoc lieu va noi dung bai giang"
+    },
+    {
+      "id": "RB-016",
+      "expected": "assessment",
+      "predicted": "assessment",
+      "keyword_score": 1,
+      "latency_ms": 0.019648,
+      "correct": true,
+      "query": "Tao de thi giua ky mon CSDL"
+    },
+    {
+      "id": "RB-017",
+      "expected": "assessment",
+      "predicted": "assessment",
+      "keyword_score": 2,
+      "latency_ms": 0.020493,
+      "correct": true,
+      "query": "Sinh cau hoi trac nghiem Python"
+    },
+    {
+      "id": "RB-018",
+      "expected": "assessment",
+      "predicted": "assessment",
+      "keyword_score": 2,
+      "latency_ms": 0.022774,
+      "correct": true,
+      "query": "Xay dung rubric cham diem cho bai tap"
+    },
+    {
+      "id": "RB-019",
+      "expected": "class_insights",
+      "predicted": "class_insights",
+      "keyword_score": 2,
+      "latency_ms": 0.023518,
+      "correct": true,
+      "query": "Phan tich hieu qua lop hoc hoc ky nay"
+    },
+    {
+      "id": "RB-020",
+      "expected": "class_insights",
+      "predicted": "class_insights",
+      "keyword_score": 1,
+      "latency_ms": 0.021665,
+      "correct": true,
+      "query": "Thong ke muc do tuong tac trong lop"
+    },
+    {
+      "id": "RB-021",
+      "expected": "class_insights",
+      "predicted": "class_insights",
+      "keyword_score": 3,
+      "latency_ms": 0.022875,
+      "correct": true,
+      "query": "Danh gia cohort sinh vien can ho tro"
+    },
+    {
+      "id": "RB-022",
+      "expected": "general",
+      "predicted": "general",
+      "keyword_score": 4,
+      "latency_ms": 0.013972,
+      "correct": true,
+      "query": "Xin chao ban"
+    },
+    {
+      "id": "RB-023",
+      "expected": "general",
+      "predicted": "general",
+      "keyword_score": 2,
+      "latency_ms": 0.017983,
+      "correct": true,
+      "query": "Cam on ban da ho tro"
+    },
+    {
+      "id": "RB-024",
+      "expected": "general",
+      "predicted": "general",
+      "keyword_score": 2,
+      "latency_ms": 0.012844,
+      "correct": true,
+      "query": "Hen gap lai"
+    },
+    {
+      "id": "RB-025",
+      "expected": "zalo_agent",
+      "predicted": "zalo_agent",
+      "keyword_score": 4,
+      "latency_ms": 0.02012,
+      "correct": true,
+      "query": "Tao nhom zalo moi cho lop K19"
+    },
+    {
+      "id": "RB-026",
+      "expected": "zalo_agent",
+      "predicted": "zalo_agent",
+      "keyword_score": 4,
+      "latency_ms": 0.021617,
+      "correct": true,
+      "query": "Them sinh vien vao nhom zalo lop"
+    },
+    {
+      "id": "RB-027",
+      "expected": "zalo_agent",
+      "predicted": "zalo_agent",
+      "keyword_score": 3,
+      "latency_ms": 0.025575,
+      "correct": true,
+      "query": "Dat deadline nhom va lich nhom cho tuan toi"
+    }
+  ]
+}

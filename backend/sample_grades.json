@@ -1,0 +1,1439 @@
+[
+  {
+    "student_code": "1771020635",
+    "full_name": "Lê Quang Thành",
+    "gpa_10": 5.06,
+    "gpa_4": 0.5,
+    "total_credits": 106,
+    "grades": [
+      {
+        "term": "K17-0",
+        "course_code": "DNU1004",
+        "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "score_10": 2.7,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1005",
+        "course_name": "Tư tưởng Hồ Chí Minh",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1008",
+        "course_name": "Giáo dục thể chất 1",
+        "credits": 1,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1009",
+        "course_name": "Giáo dục thể chất 2",
+        "credits": 1,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1011",
+        "course_name": "Giáo dục Quốc phòng và An ninh 1",
+        "credits": 3,
+        "score_10": 5.9,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1012",
+        "course_name": "Giáo dục Quốc phòng và An ninh 2",
+        "credits": 2,
+        "score_10": 6.6,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1013",
+        "course_name": "Giáo dục Quốc phòng và An ninh 3",
+        "credits": 2,
+        "score_10": 5.4,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1014",
+        "course_name": "Giáo dục Quốc phòng và An ninh 4",
+        "credits": 4,
+        "score_10": 5.2,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1015",
+        "course_name": "Lý luận và phương pháp giáo dục thể chất",
+        "credits": 1,
+        "score_10": 3.7,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4103",
+        "course_name": "Nhập môn học máy",
+        "credits": 2,
+        "score_10": 3.1,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4111",
+        "course_name": "Phát triển phần mềm mã nguồn mở",
+        "credits": 2,
+        "score_10": 1.6,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1006",
+        "course_name": "Kỹ năng mềm cơ bản",
+        "credits": 3,
+        "score_10": 8.5,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1010",
+        "course_name": "Giáo dục thể chất 3",
+        "credits": 1,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4001",
+        "course_name": "Nhập môn công nghệ thông tin",
+        "credits": 2,
+        "score_10": 8.5,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4003",
+        "course_name": "Lập trình cơ bản",
+        "credits": 3,
+        "score_10": 8.5,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "ENG2001",
+        "course_name": "Tiếng Anh 1",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT3002",
+        "course_name": "Đại số tuyến tính và tối ưu",
+        "credits": 3,
+        "score_10": 3.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4002",
+        "course_name": "Kiến trúc và hệ điều hành máy tính",
+        "credits": 3,
+        "score_10": 2.5,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4013",
+        "course_name": "Hệ thống máy tính",
+        "credits": 3,
+        "score_10": 9.0,
+        "score_4": 4.0,
+        "letter_grade": "A+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "ENG2002",
+        "course_name": "Tiếng Anh 2",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT3001",
+        "course_name": "Giải tích",
+        "credits": 3,
+        "score_10": 4.5,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4004",
+        "course_name": "Cấu trúc dữ liệu và giải thuật",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4014",
+        "course_name": "Thiết kế web và triển khai hệ thống phần mềm",
+        "credits": 3,
+        "score_10": 8.5,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "ENG2003",
+        "course_name": "Tiếng Anh 3",
+        "credits": 3,
+        "score_10": 7.3,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT3003",
+        "course_name": "Toán rời rạc",
+        "credits": 3,
+        "score_10": 6.8,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4005",
+        "course_name": "Cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 3.3,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4007",
+        "course_name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "score_10": 7.6,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4015",
+        "course_name": "Thiết kế, lập trình Front-End",
+        "credits": 3,
+        "score_10": 9.5,
+        "score_4": 4.0,
+        "letter_grade": "A+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "ENG2004",
+        "course_name": "Tiếng Anh 4",
+        "credits": 3,
+        "score_10": 6.3,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT3004",
+        "course_name": "Xác suất thống kê và phân tích dữ liệu",
+        "credits": 3,
+        "score_10": 7.3,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4006",
+        "course_name": "Mạng máy tính",
+        "credits": 2,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4008",
+        "course_name": "Hệ quản trị cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 6.7,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4018",
+        "course_name": "Lập trình Python",
+        "credits": 2,
+        "score_10": 8.5,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1001",
+        "course_name": "Triết học Mác-Lênin",
+        "credits": 3,
+        "score_10": 6.9,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1002",
+        "course_name": "Kinh tế chính trị Mác-Lênin",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1007",
+        "course_name": "Kỹ năng mềm nâng cao",
+        "credits": 3,
+        "score_10": 8.7,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4009",
+        "course_name": "Phân tích, thiết kế hệ thống thông tin",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4011",
+        "course_name": "Trí tuệ nhân tạo",
+        "credits": 3,
+        "score_10": 7.9,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4012",
+        "course_name": "Nhập môn an toàn, bảo mật thông tin",
+        "credits": 3,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-7",
+        "course_code": "DNU1003",
+        "course_name": "Chủ nghĩa xã hội khoa học",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-7",
+        "course_code": "ECM2001",
+        "course_name": "Phương pháp nghiên cứu khoa học",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-7",
+        "course_code": "FIT4016",
+        "course_name": "Thiết kế, lập trình Back-End",
+        "credits": 3,
+        "score_10": 3.1,
+        "score_4": null,
+        "letter_grade": null,
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "BBA3004",
+        "course_name": "Khởi nghiệp và Đổi mới sáng tạo",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4010",
+        "course_name": "Công nghệ phần mềm",
+        "credits": 3,
+        "score_10": 2.3,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4017",
+        "course_name": "Hội nhập và quản trị phần mềm doanh nghiệp",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4112",
+        "course_name": "Dữ liệu lớn, khai phá dữ liệu",
+        "credits": 0,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "LAW2001",
+        "course_name": "Pháp luật đại cương",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      }
+    ]
+  },
+  {
+    "student_code": "1771020424",
+    "full_name": "Nguyễn Quang Linh",
+    "gpa_10": 5.13,
+    "gpa_4": 0.5,
+    "total_credits": 107,
+    "grades": [
+      {
+        "term": "K17-0",
+        "course_code": "DNU1004",
+        "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "score_10": 6.3,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1005",
+        "course_name": "Tư tưởng Hồ Chí Minh",
+        "credits": 2,
+        "score_10": 6.0,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1008",
+        "course_name": "Giáo dục thể chất 1",
+        "credits": 1,
+        "score_10": 1.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1009",
+        "course_name": "Giáo dục thể chất 2",
+        "credits": 1,
+        "score_10": 1.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1011",
+        "course_name": "Giáo dục Quốc phòng và An ninh 1",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1012",
+        "course_name": "Giáo dục Quốc phòng và An ninh 2",
+        "credits": 2,
+        "score_10": 4.4,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1013",
+        "course_name": "Giáo dục Quốc phòng và An ninh 3",
+        "credits": 2,
+        "score_10": 7.2,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1014",
+        "course_name": "Giáo dục Quốc phòng và An ninh 4",
+        "credits": 4,
+        "score_10": 5.3,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1015",
+        "course_name": "Lý luận và phương pháp giáo dục thể chất",
+        "credits": 1,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4103",
+        "course_name": "Nhập môn học máy",
+        "credits": 2,
+        "score_10": 3.6,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4111",
+        "course_name": "Phát triển phần mềm mã nguồn mở",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1006",
+        "course_name": "Kỹ năng mềm cơ bản",
+        "credits": 3,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1010",
+        "course_name": "Giáo dục thể chất 3",
+        "credits": 1,
+        "score_10": 1.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4001",
+        "course_name": "Nhập môn công nghệ thông tin",
+        "credits": 2,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4003",
+        "course_name": "Lập trình cơ bản",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "ENG2001",
+        "course_name": "Tiếng Anh 1",
+        "credits": 3,
+        "score_10": 5.0,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT3002",
+        "course_name": "Đại số tuyến tính và tối ưu",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4002",
+        "course_name": "Kiến trúc và hệ điều hành máy tính",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4013",
+        "course_name": "Hệ thống máy tính",
+        "credits": 3,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "ENG2002",
+        "course_name": "Tiếng Anh 2",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT3001",
+        "course_name": "Giải tích",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4004",
+        "course_name": "Cấu trúc dữ liệu và giải thuật",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4014",
+        "course_name": "Thiết kế web và triển khai hệ thống phần mềm",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "ENG2003",
+        "course_name": "Tiếng Anh 3",
+        "credits": 3,
+        "score_10": 5.7,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT3003",
+        "course_name": "Toán rời rạc",
+        "credits": 3,
+        "score_10": 6.4,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4005",
+        "course_name": "Cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 7.8,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4007",
+        "course_name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "score_10": 7.9,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4015",
+        "course_name": "Thiết kế, lập trình Front-End",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "ENG2004",
+        "course_name": "Tiếng Anh 4",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT3004",
+        "course_name": "Xác suất thống kê và phân tích dữ liệu",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4006",
+        "course_name": "Mạng máy tính",
+        "credits": 2,
+        "score_10": 7.8,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4008",
+        "course_name": "Hệ quản trị cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 5.2,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4018",
+        "course_name": "Lập trình Python",
+        "credits": 2,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1001",
+        "course_name": "Triết học Mác-Lênin",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1002",
+        "course_name": "Kinh tế chính trị Mác-Lênin",
+        "credits": 2,
+        "score_10": 6.2,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1007",
+        "course_name": "Kỹ năng mềm nâng cao",
+        "credits": 3,
+        "score_10": 9.2,
+        "score_4": 4.0,
+        "letter_grade": "A+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4009",
+        "course_name": "Phân tích, thiết kế hệ thống thông tin",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4011",
+        "course_name": "Trí tuệ nhân tạo",
+        "credits": 3,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4012",
+        "course_name": "Nhập môn an toàn, bảo mật thông tin",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-7",
+        "course_code": "DNU1003",
+        "course_name": "Chủ nghĩa xã hội khoa học",
+        "credits": 2,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-7",
+        "course_code": "ECM2001",
+        "course_name": "Phương pháp nghiên cứu khoa học",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-7",
+        "course_code": "FIT4016",
+        "course_name": "Thiết kế, lập trình Back-End",
+        "credits": 3,
+        "score_10": 2.6,
+        "score_4": null,
+        "letter_grade": null,
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "BBA3004",
+        "course_name": "Khởi nghiệp và Đổi mới sáng tạo",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4010",
+        "course_name": "Công nghệ phần mềm",
+        "credits": 3,
+        "score_10": 3.3,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4017",
+        "course_name": "Hội nhập và quản trị phần mềm doanh nghiệp",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4102",
+        "course_name": "Lập trình Mobile",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "LAW2001",
+        "course_name": "Pháp luật đại cương",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      }
+    ]
+  },
+  {
+    "student_code": "1771020110",
+    "full_name": "Nguyễn Duy Công",
+    "gpa_10": 5.58,
+    "gpa_4": 1.0,
+    "total_credits": 106,
+    "grades": [
+      {
+        "term": "K17-0",
+        "course_code": "DNU1004",
+        "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1005",
+        "course_name": "Tư tưởng Hồ Chí Minh",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1008",
+        "course_name": "Giáo dục thể chất 1",
+        "credits": 1,
+        "score_10": 9.0,
+        "score_4": 4.0,
+        "letter_grade": "A+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1009",
+        "course_name": "Giáo dục thể chất 2",
+        "credits": 1,
+        "score_10": 6.6,
+        "score_4": 4.0,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1011",
+        "course_name": "Giáo dục Quốc phòng và An ninh 1",
+        "credits": 3,
+        "score_10": 6.5,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1012",
+        "course_name": "Giáo dục Quốc phòng và An ninh 2",
+        "credits": 2,
+        "score_10": 7.3,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1013",
+        "course_name": "Giáo dục Quốc phòng và An ninh 3",
+        "credits": 2,
+        "score_10": 5.3,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1014",
+        "course_name": "Giáo dục Quốc phòng và An ninh 4",
+        "credits": 4,
+        "score_10": 5.4,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "DNU1015",
+        "course_name": "Lý luận và phương pháp giáo dục thể chất",
+        "credits": 1,
+        "score_10": 7.2,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4103",
+        "course_name": "Nhập môn học máy",
+        "credits": 2,
+        "score_10": 6.2,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-0",
+        "course_code": "FIT4111",
+        "course_name": "Phát triển phần mềm mã nguồn mở",
+        "credits": 2,
+        "score_10": 5.9,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1006",
+        "course_name": "Kỹ năng mềm cơ bản",
+        "credits": 3,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "DNU1010",
+        "course_name": "Giáo dục thể chất 3",
+        "credits": 1,
+        "score_10": 6.6,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4001",
+        "course_name": "Nhập môn công nghệ thông tin",
+        "credits": 2,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-1",
+        "course_code": "FIT4003",
+        "course_name": "Lập trình cơ bản",
+        "credits": 3,
+        "score_10": 5.0,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "ENG2001",
+        "course_name": "Tiếng Anh 1",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT3002",
+        "course_name": "Đại số tuyến tính và tối ưu",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4002",
+        "course_name": "Kiến trúc và hệ điều hành máy tính",
+        "credits": 3,
+        "score_10": 6.0,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-2",
+        "course_code": "FIT4013",
+        "course_name": "Hệ thống máy tính",
+        "credits": 3,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "ENG2002",
+        "course_name": "Tiếng Anh 2",
+        "credits": 3,
+        "score_10": 6.0,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT3001",
+        "course_name": "Giải tích",
+        "credits": 3,
+        "score_10": 5.5,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4004",
+        "course_name": "Cấu trúc dữ liệu và giải thuật",
+        "credits": 3,
+        "score_10": 7.5,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-3",
+        "course_code": "FIT4014",
+        "course_name": "Thiết kế web và triển khai hệ thống phần mềm",
+        "credits": 3,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "ENG2003",
+        "course_name": "Tiếng Anh 3",
+        "credits": 3,
+        "score_10": 6.9,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT3003",
+        "course_name": "Toán rời rạc",
+        "credits": 3,
+        "score_10": 6.4,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4005",
+        "course_name": "Cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 6.4,
+        "score_4": 2.0,
+        "letter_grade": "C",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4007",
+        "course_name": "Lập trình hướng đối tượng",
+        "credits": 3,
+        "score_10": 6.9,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-4",
+        "course_code": "FIT4015",
+        "course_name": "Thiết kế, lập trình Front-End",
+        "credits": 3,
+        "score_10": 8.0,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "ENG2004",
+        "course_name": "Tiếng Anh 4",
+        "credits": 3,
+        "score_10": 7.0,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT3004",
+        "course_name": "Xác suất thống kê và phân tích dữ liệu",
+        "credits": 3,
+        "score_10": 7.2,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4006",
+        "course_name": "Mạng máy tính",
+        "credits": 2,
+        "score_10": 8.8,
+        "score_4": 3.7,
+        "letter_grade": "A",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4008",
+        "course_name": "Hệ quản trị cơ sở dữ liệu",
+        "credits": 3,
+        "score_10": 6.9,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-5",
+        "course_code": "FIT4018",
+        "course_name": "Lập trình Python",
+        "credits": 2,
+        "score_10": 7.8,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1001",
+        "course_name": "Triết học Mác-Lênin",
+        "credits": 3,
+        "score_10": 5.2,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1002",
+        "course_name": "Kinh tế chính trị Mác-Lênin",
+        "credits": 2,
+        "score_10": 5.2,
+        "score_4": 1.5,
+        "letter_grade": "D+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "DNU1007",
+        "course_name": "Kỹ năng mềm nâng cao",
+        "credits": 3,
+        "score_10": 8.2,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4009",
+        "course_name": "Phân tích, thiết kế hệ thống thông tin",
+        "credits": 3,
+        "score_10": 7.1,
+        "score_4": 3.0,
+        "letter_grade": "B",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4011",
+        "course_name": "Trí tuệ nhân tạo",
+        "credits": 3,
+        "score_10": 8.2,
+        "score_4": 3.5,
+        "letter_grade": "B+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-6",
+        "course_code": "FIT4012",
+        "course_name": "Nhập môn an toàn, bảo mật thông tin",
+        "credits": 3,
+        "score_10": 6.7,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-7",
+        "course_code": "DNU1003",
+        "course_name": "Chủ nghĩa xã hội khoa học",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-7",
+        "course_code": "ECM2001",
+        "course_name": "Phương pháp nghiên cứu khoa học",
+        "credits": 3,
+        "score_10": 6.8,
+        "score_4": 2.5,
+        "letter_grade": "C+",
+        "is_passed": true
+      },
+      {
+        "term": "K17-7",
+        "course_code": "FIT4016",
+        "course_name": "Thiết kế, lập trình Back-End",
+        "credits": 3,
+        "score_10": 6.2,
+        "score_4": null,
+        "letter_grade": null,
+        "is_passed": true
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4010",
+        "course_name": "Công nghệ phần mềm",
+        "credits": 3,
+        "score_10": 2.9,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4017",
+        "course_name": "Hội nhập và quản trị phần mềm doanh nghiệp",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4102",
+        "course_name": "Lập trình Mobile",
+        "credits": 3,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "FIT4112",
+        "course_name": "Dữ liệu lớn, khai phá dữ liệu",
+        "credits": 0,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      },
+      {
+        "term": "K17-8",
+        "course_code": "LAW2001",
+        "course_name": "Pháp luật đại cương",
+        "credits": 2,
+        "score_10": 0.0,
+        "score_4": 0.0,
+        "letter_grade": "F",
+        "is_passed": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+flowchart LR
+  T[Thought] --> A[Action]
+  A --> O[Observation]
+  O --> R{Done?}
+  R -- No --> T
+  R -- Yes --> F[Final Answer]

@@ -1,0 +1,1046 @@
+[
+  {
+    "code": "AI2001",
+    "name": "Học tăng cường",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "AI2002",
+    "name": "MLOps căn bản",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ATB103",
+    "name": "An toàn, bảo mật thông tin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "BBA3004",
+    "name": "Khởi nghiệp và Đổi mới sáng tạo",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CAP2001",
+    "name": "Chuyên đề tốt nghiệp",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "CLD2001",
+    "name": "Cloud nâng cao",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CND095",
+    "name": "Công nghệ dữ liệu",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "CNP099",
+    "name": "Công nghệ phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CS2001",
+    "name": "Thuật toán nâng cao",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CS2002",
+    "name": "Lập trình song song",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CSC4001",
+    "name": "Kho dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CSC4002",
+    "name": "Dữ liệu lớn",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CSC4003",
+    "name": "Khai phá dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CSC4004",
+    "name": "Học máy",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "CĐS106",
+    "name": "Chuyển đổi số",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DEF1001",
+    "name": "Giáo dục quốc phòng–an ninh (chương trình cũ)",
+    "credits": 5,
+    "is_active": true
+  },
+  {
+    "code": "DEF1002",
+    "name": "Giáo dục quốc phòng–an ninh (chương trình mới)",
+    "credits": 8,
+    "is_active": true
+  },
+  {
+    "code": "DLL100",
+    "name": "Dữ liệu lớn",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1001",
+    "name": "Triết học Mác-Lênin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "DNU1002",
+    "name": "Kinh tế chính trị Mác-Lênin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1003",
+    "name": "Chủ nghĩa xã hội khoa học",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1004",
+    "name": "Lịch sử Đảng Cộng sản Việt Nam",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1005",
+    "name": "Tư tưởng Hồ Chí Minh",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1006",
+    "name": "Kỹ năng mềm cơ bản",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "DNU1007",
+    "name": "Kỹ năng mềm nâng cao",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "DNU1008",
+    "name": "Giáo dục thể chất 1",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "DNU1009",
+    "name": "Giáo dục thể chất 2",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "DNU1010",
+    "name": "Giáo dục thể chất 3",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "DNU1011",
+    "name": "Giáo dục Quốc phòng và An ninh 1",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "DNU1012",
+    "name": "Giáo dục Quốc phòng và An ninh 2",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1013",
+    "name": "Giáo dục Quốc phòng và An ninh 3",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "DNU1014",
+    "name": "Giáo dục Quốc phòng và An ninh 4",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "DNU1015",
+    "name": "Lý luận và phương pháp giáo dục thể chất",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "DS2001",
+    "name": "Phân tích dữ liệu nâng cao",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ECM2001",
+    "name": "Phương pháp nghiên cứu khoa học",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ELEC3001",
+    "name": "Chuyên đề tự chọn 1",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ELEC3002",
+    "name": "Chuyên đề tự chọn 2",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ELEC3003",
+    "name": "Chuyên đề tự chọn 3",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ELEC3004",
+    "name": "Chuyên đề tự chọn 4",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ENG1001",
+    "name": "Tiếng Anh 1",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ENG1002",
+    "name": "Tiếng Anh 2",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ENG1003",
+    "name": "Tiếng Anh 3",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ENG2001",
+    "name": "Tiếng Anh 1",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ENG2002",
+    "name": "Tiếng Anh 2",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ENG2003",
+    "name": "Tiếng Anh 3",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "ENG2004",
+    "name": "Tiếng Anh 4",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT3001",
+    "name": "Giải tích",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT3002",
+    "name": "Đại số tuyến tính và tối ưu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT3003",
+    "name": "Toán rời rạc",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT3004",
+    "name": "Xác suất thống kê và phân tích dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4001",
+    "name": "Nhập môn công nghệ thông tin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4002",
+    "name": "Kiến trúc và hệ điều hành máy tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4003",
+    "name": "Lập trình cơ bản",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4004",
+    "name": "Cấu trúc dữ liệu và giải thuật",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4005",
+    "name": "Cơ sở dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4006",
+    "name": "Mạng máy tính",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4007",
+    "name": "Lập trình hướng đối tượng",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4008",
+    "name": "Hệ quản trị cơ sở dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4009",
+    "name": "Phân tích, thiết kế hệ thống thông tin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4010",
+    "name": "Công nghệ phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4011",
+    "name": "Trí tuệ nhân tạo",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4012",
+    "name": "Nhập môn an toàn, bảo mật thông tin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4013",
+    "name": "Hệ thống máy tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4014",
+    "name": "Thiết kế web và triển khai hệ thống phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4015",
+    "name": "Thiết kế, lập trình Front-End",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4016",
+    "name": "Thiết kế, lập trình Back-End",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4017",
+    "name": "Hội nhập và quản trị phần mềm doanh nghiệp",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4018",
+    "name": "Lập trình Python",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4101",
+    "name": "Kiến trúc và thiết kế phần mềm",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4102",
+    "name": "Lập trình Mobile",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4103",
+    "name": "Nhập môn học máy",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4104",
+    "name": "Dự án thiết kế, lập trình Full-Stack",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4110",
+    "name": "Dịch vụ kết nối và Công nghệ nền tảng",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4111",
+    "name": "Phát triển phần mềm mã nguồn mở",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4112",
+    "name": "Dữ liệu lớn, khai phá dữ liệu",
+    "credits": 0,
+    "is_active": true
+  },
+  {
+    "code": "FIT4116",
+    "name": "Thị giác máy tính",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4117",
+    "name": "Quản trị dự án công nghệ thông tin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4118",
+    "name": "Công nghệ thông tin trong chuyển đổi số",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4201",
+    "name": "Hệ thống nhúng",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4202",
+    "name": "Tổng quan về IoT và Lập trình nhúng",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4203",
+    "name": "Lập trình IoT",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4301",
+    "name": "Phân tích nghiệp vụ phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "FIT4302",
+    "name": "Giao diện và trải nghiệm người dùng",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "FIT4303",
+    "name": "Hệ thống thông tin quản lý",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "GDQ087",
+    "name": "Giáo dục quốc phòng P1",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "GDQ088",
+    "name": "Giáo dục quốc phòng P2",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "GDQ089",
+    "name": "Giáo dục quốc phòng P3",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "GDQ090",
+    "name": "Giáo dục quốc phòng P4",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "HM096",
+    "name": "Học máy",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "INT1001",
+    "name": "Nhập môn lập trình",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1002",
+    "name": "Cấu trúc dữ liệu và giải thuật",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1003",
+    "name": "Cơ sở dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1004",
+    "name": "Lập trình hướng đối tượng",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1005",
+    "name": "Mạng máy tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1006",
+    "name": "Hệ điều hành",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1007",
+    "name": "Phát triển ứng dụng web",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1008",
+    "name": "Trí tuệ nhân tạo",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1009",
+    "name": "Machine Learning",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1010",
+    "name": "Đồ án/Khóa luận tốt nghiệp",
+    "credits": 10,
+    "is_active": true
+  },
+  {
+    "code": "INT1011",
+    "name": "Toán rời rạc",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1012",
+    "name": "Giải tích",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1013",
+    "name": "Đại số tuyến tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1014",
+    "name": "Xác suất thống kê",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1015",
+    "name": "Kiến trúc máy tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1016",
+    "name": "Kỹ nghệ phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1019",
+    "name": "An toàn thông tin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1020",
+    "name": "Tương tác người-máy (HCI)",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "INT1021",
+    "name": "Phân tích & thiết kế hệ thống",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1022",
+    "name": "Hệ phân tán",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1023",
+    "name": "Điện toán đám mây",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1024",
+    "name": "DevOps cơ bản",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1025",
+    "name": "Khai phá dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1026",
+    "name": "Học sâu (Deep Learning)",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1027",
+    "name": "Thị giác máy tính",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1028",
+    "name": "Xử lý ngôn ngữ tự nhiên",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1029",
+    "name": "Phát triển ứng dụng di động",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1030",
+    "name": "Kiểm thử phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1031",
+    "name": "Quản lý dự án CNTT",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "INT1033",
+    "name": "Cơ sở dữ liệu nâng cao",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT1034",
+    "name": "Bảo mật ứng dụng Web",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "INT2001",
+    "name": "Thực tập doanh nghiệp",
+    "credits": 5,
+    "is_active": true
+  },
+  {
+    "code": "IS2001",
+    "name": "Kho dữ liệu & BI",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "IS2002",
+    "name": "ERP & hệ thống thông tin doanh nghiệp",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "KNM073",
+    "name": "Kỹ năng mềm cơ bản",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "KNM091",
+    "name": "Kỹ năng mềm nâng cao",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "KTC079",
+    "name": "Kinh tế chính trị Mác - Lênin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "LAW1001",
+    "name": "Đạo đức & pháp luật CNTT",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "LAW2001",
+    "name": "Pháp luật đại cương",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "LLV067",
+    "name": "Lý luận và phương pháp Giáo dục thể chất 1",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "LTC074",
+    "name": "Lập trình cơ bản",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "LTI093",
+    "name": "Lập trình IoT",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "LTM101",
+    "name": "Lập trình mobile",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "LTM107",
+    "name": "Lập trình mạng",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "LTT092",
+    "name": "Lý thuyết, thiết kế cơ sở dữ liệu",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "NMC075",
+    "name": "Nhập môn công nghệ thông tin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "PE1001",
+    "name": "Giáo dục thể chất 1",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "PE1002",
+    "name": "Giáo dục thể chất 2",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "PLĐ076",
+    "name": "Pháp luật đại cương",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "POL0001",
+    "name": "Sinh hoạt công dân",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "POL1001",
+    "name": "Triết học Mác–Lênin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "POL1003",
+    "name": "Chủ nghĩa xã hội khoa học",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "POL1004",
+    "name": "Lịch sử Đảng Cộng sản Việt Nam",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "POL1005",
+    "name": "Tư tưởng Hồ Chí Minh",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "PTT097",
+    "name": "Phân tích, thiết kế hệ thống thông tin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "QTD109",
+    "name": "Quản trị dự án công nghệ thông tin",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "SE2001",
+    "name": "Kiến trúc phần mềm",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "SE2002",
+    "name": "Kỹ thuật yêu cầu",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "SE2003",
+    "name": "Agile/Scrum",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "SEC2001",
+    "name": "Web Security",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "SEM2001",
+    "name": "Seminar nghề nghiệp",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "SEM4001",
+    "name": "Seminar nghiên cứu",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "SKL1001",
+    "name": "Kỹ năng mềm & học tập đại học",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "TAP081",
+    "name": "Tiếng Anh P1",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TAP086",
+    "name": "Tiếng Anh P2",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TAP094",
+    "name": "Tiếng Anh P3",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TAP098",
+    "name": "Tiếng Anh P4",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "TAP105",
+    "name": "Tiếng Anh P5",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "TGT082",
+    "name": "Toán giải tích",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "THM083",
+    "name": "Triết học Mác - Lênin",
+    "credits": 3,
+    "is_active": true
+  },
+  {
+    "code": "TTC077",
+    "name": "Thực tập CNTT1: Hệ thống máy tính",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTC080",
+    "name": "Thực tập CNTT2: Thiết kế web và triển khai hệ thống phần mềm",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTC085",
+    "name": "Thực tập CNTT3: Thiết kế, lập trình Front-End",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTC102",
+    "name": "Thực tập CNTT5: Triển khai ứng dụng AI, IoT",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTC104",
+    "name": "Thực tập CNTT6: Cài đặt, cấu hình máy chủ, mạng, triển khai ứng dụng",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTC110",
+    "name": "Thực tập CNTT7: Thực tập doanh nghiệp",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "TTT068",
+    "name": "Thực tập tốt nghiệp",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "UI2001",
+    "name": "Thiết kế UI/UX",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "V(B069",
+    "name": "Võ (Cơ bản)",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "XST084",
+    "name": "Xác suất thống kê và phân tích dữ liệu",
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "code": "Y(B070",
+    "name": "Yoga (Cơ bản)",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "ZB071",
+    "name": "Zumba(Cơ bản)",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "ZC072",
+    "name": "Zumba(Nâng cao)",
+    "credits": 1,
+    "is_active": true
+  },
+  {
+    "code": "ĐST078",
+    "name": "Đại số tuyến tính, tối ưu",
+    "credits": 2,
+    "is_active": true
+  },
+  {
+    "code": "ỨDC108",
+    "name": "Ứng dụng Công nghệ thông tin trong doanh nghiệp",
+    "credits": 3,
+    "is_active": true
+  }
+]

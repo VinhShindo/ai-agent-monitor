@@ -1,0 +1,14 @@
+1. source venv/bin/activate
+Kích hoạt virtual environment (venv) để sử dụng đúng Python và các thư viện đã cài riêng cho dự án.
+
+2. export HF_HOME=/hdd3/speech_project/vietlv/datn/FullDATN/backend/hf_cache
+Thiết lập thư mục lưu cache chung của Hugging Face (models, tokenizer, metadata…) nhằm tránh tải lại nhiều lần và quản lý dữ liệu tập trung.
+
+3. export TRANSFORMERS_CACHE=/hdd3/speech_project/vietlv/datn/FullDATN/backend/hf_cache
+Chỉ định rõ thư mục cache cho Transformers
+
+4. python -m uvicorn main:app --reload --host 0.0.0.0 --port 12333
+Khởi chạy FastAPI application (app trong file main.py) bằng Uvicorn:
+--reload: tự động restart server khi code thay đổi (phù hợp dev)
+--host 0.0.0.0: cho phép truy cập từ máy khác trong mạng
+--port 12333: server chạy tại cổng 12333

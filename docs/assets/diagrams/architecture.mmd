@@ -1,0 +1,14 @@
+flowchart TD
+  A[Client UI] --> B[FastAPI Gateway]
+  B --> C[Multi-Agent Orchestrator]
+  C --> D[Analytics Agent]
+  C --> E[Academic Agent]
+  C --> F[Schedule Agent]
+  C --> G[RAG Agent]
+  C --> H[General Agent]
+  C --> I[Planning Agent]
+  D --> J[(PostgreSQL)]
+  E --> J
+  F --> J
+  G --> K[(ChromaDB)]
+  C --> L[Memory Service]

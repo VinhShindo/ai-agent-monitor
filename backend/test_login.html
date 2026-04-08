@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Login</title>
+    <style>
+        body { font-family: Arial; margin: 50px; }
+        input { padding: 10px; margin: 10px 0; width: 300px; display: block; }
+        button { padding: 10px 20px; cursor: pointer; }
+        #result { margin-top: 20px; padding: 20px; background: #f0f0f0; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Test Login API</h1>
+    
+    <input type="email" id="email" placeholder="Email" value="admin@fitdnu.edu.vn">
+    <input type="password" id="password" placeholder="Password" value="password123">
+    <button onclick="testLogin()">Test Login</button>
+    
+    <div id="result"></div>
+
+    <script>
+        async function testLogin() {
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const resultDiv = document.getElementById('result');
+            
+            resultDiv.innerHTML = '⏳ Testing...';
+            
+            try {
+                // Test 1: Form data (correct way)
+                const formData = new URLSearchParams();
+                formData.append('username', email);
+                formData.append('password', password);
+                
+                console.log('Sending request to http://localhost:12333/auth/login');
+                console.log('FormData:', formData.toString());
+                
+                const response = await fetch('http://localhost:12333/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: formData
+                });
+                
+                console.log('Response status:', response.status);
+                
+                if (!response.ok) {
+                    const error = await response.json();
+                    throw new Error(error.detail || 'Login failed');
+                }
+                
+                const data = await response.json();
+                console.log('Success:', data);
+                
+                resultDiv.innerHTML = `
+                    <div class="success">
+                        <h3>✅ Login Successful!</h3>
+                        <p><strong>Access Token:</strong></p>
+                        <pre>${data.access_token}</pre>
+                        <p><strong>Token Type:</strong> ${data.token_type}</p>
+                    </div>
+                `;
+                
+                // Store in localStorage like the real app
+                localStorage.setItem('access_token', data.access_token);
+                
+            } catch (error) {
+                console.error('Error:', error);
+                resultDiv.innerHTML = `
+                    <div class="error">
+                        <h3>❌ Login Failed</h3>
+                        <p>${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+        
+        // Auto test on load (optional)
+        // window.onload = () => testLogin();
+    </script>
+</body>
+</html>

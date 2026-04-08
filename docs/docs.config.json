@@ -1,0 +1,18 @@
+{
+  "siteName": "EduConnect DNU-AIMAS Docs",
+  "language": "vi",
+  "version": "v1.0.0",
+  "route": "/docs",
+  "sections": [
+    { "id": "overview", "file": "01-overview.md", "priority": "high" },
+    { "id": "agent-system", "file": "02-agent-system.md", "priority": "high" },
+    { "id": "tool-system", "file": "03-tool-system.md", "priority": "high" },
+    { "id": "rag-kb", "file": "04-rag-kb.md", "priority": "medium" },
+    { "id": "memory", "file": "05-memory-system.md", "priority": "medium" },
+    { "id": "models", "file": "06-model-selection.md", "priority": "medium" },
+    { "id": "api", "file": "07-api-reference.md", "priority": "medium" },
+    { "id": "guides", "file": "08-user-guides.md", "priority": "high" },
+    { "id": "technical", "file": "09-technical-guide.md", "priority": "low" },
+    { "id": "faq", "file": "10-faq-troubleshooting.md", "priority": "low" }
+  ]
+}

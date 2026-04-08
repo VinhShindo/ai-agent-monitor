@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect Social Chat - Group Chat</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            overflow: hidden;
+        }
+
+        .group-chat-container {
+            display: flex;
+            height: 100vh;
+            background: #f0f2f5;
+        }
+
+        /* ========== LEFT SIDEBAR - GROUPS ========== */
+        .sidebar {
+            width: 280px;
+            background: #ffffff;
+            border-right: 1px solid #e4e6eb;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .sidebar-header {
+            padding: 20px 16px;
+            border-bottom: 1px solid #e4e6eb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sidebar-header h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #050505;
+        }
+
+        .groups-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px;
+        }
+
+        .group-item {
+            display: flex;
+            align-items: center;
+            padding: 10px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-bottom: 4px;
+        }
+
+        .group-item:hover {
+            background: #f0f2f5;
+        }
+
+        .group-item.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .group-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .group-item.active .group-icon {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .group-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .group-name {
+            font-size: 15px;
+            font-weight: 600;
+            color: #050505;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .group-item.active .group-name {
+            color: white;
+        }
+
+        .group-type {
+            font-size: 12px;
+            color: #65676b;
+            text-transform: capitalize;
+        }
+
+        .group-item.active .group-type {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .unread-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 12px;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .sidebar-footer {
+            padding: 12px;
+            border-top: 1px solid #e4e6eb;
+            background: #fafafa;
+        }
+
+        .user-profile {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            border-radius: 12px;
+        }
+
+        .user-profile .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+
+        .user-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #050505;
+        }
+
+        .user-status {
+            font-size: 12px;
+            color: #65676b;
+        }
+
+        /* ========== MAIN CHAT AREA ========== */
+        .chat-main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: #ffffff;
+        }
+
+        .chat-header {
+            height: 64px;
+            border-bottom: 1px solid #e4e6eb;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            background: #ffffff;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .chat-header-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .chat-header-left h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #050505;
+        }
+
+        .channel-topic {
+            font-size: 13px;
+            color: #65676b;
+        }
+
+        .chat-header-right {
+            display: flex;
+            gap: 8px;
+        }
+
+        .icon-button {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: none;
+            background: transparent;
+            color: #65676b;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .icon-button:hover {
+            background: #f0f2f5;
+            color: #050505;
+        }
+
+        /* ========== MESSAGES AREA ========== */
+        .messages-area {
+            flex: 1;
+            overflow-y: auto;
+            background: #f8f9fa;
+        }
+
+        .messages-container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .message {
+            display: flex;
+            margin-bottom: 16px;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .message-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .message-header {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 4px;
+            gap: 8px;
+        }
+
+        .message-author {
+            font-size: 15px;
+            font-weight: 600;
+            color: #050505;
+        }
+
+        .message-time {
+            font-size: 12px;
+            color: #8e8e93;
+        }
+
+        .message-bubble {
+            padding: 12px 16px;
+            border-radius: 18px;
+            max-width: 70%;
+            word-wrap: break-word;
+        }
+
+        .other-message .message-bubble {
+            background: #e4e6eb;
+            color: #050505;
+            border-bottom-left-radius: 4px;
+        }
+
+        .my-message {
+            justify-content: flex-end;
+        }
+
+        .my-message .message-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .my-message .message-bubble {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message-bubble p {
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .message-time-right {
+            font-size: 11px;
+            color: #8e8e93;
+            margin-top: 4px;
+        }
+
+        .message-reactions {
+            display: flex;
+            gap: 4px;
+            margin-top: 4px;
+        }
+
+        .reaction {
+            background: #ffffff;
+            border: 1px solid #e4e6eb;
+            border-radius: 12px;
+            padding: 4px 10px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .reaction:hover {
+            background: #f0f2f5;
+            transform: scale(1.05);
+        }
+
+        /* ========== MESSAGE INPUT ========== */
+        .message-input-container {
+            padding: 16px 20px;
+            border-top: 1px solid #e4e6eb;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .message-input-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            background: #f0f2f5;
+            border-radius: 24px;
+            padding: 0 16px;
+            transition: all 0.2s;
+        }
+
+        .message-input-wrapper:focus-within {
+            background: #e4e6eb;
+            box-shadow: 0 0 0 2px #667eea;
+        }
+
+        .message-input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            padding: 12px 8px;
+            font-size: 15px;
+            color: #050505;
+            outline: none;
+        }
+
+        .message-input::placeholder {
+            color: #8e8e93;
+        }
+
+        .send-button {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+            font-size: 20px;
+        }
+
+        .send-button:hover:not(:disabled) {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .send-button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .emoji-picker {
+            position: absolute;
+            bottom: 80px;
+            right: 80px;
+            background: white;
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            display: flex;
+            gap: 8px;
+            z-index: 100;
+        }
+
+        .emoji-picker button {
+            font-size: 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+
+        .emoji-picker button:hover {
+            background: #f0f2f5;
+        }
+
+        /* ========== RIGHT SIDEBAR - MEMBERS ========== */
+        .members-sidebar {
+            width: 260px;
+            background: #ffffff;
+            border-left: 1px solid #e4e6eb;
+            display: flex;
+            flex-direction: column;
+            box-shadow: -2px 0 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .members-header {
+            padding: 20px 16px;
+            border-bottom: 1px solid #e4e6eb;
+            font-size: 13px;
+            font-weight: 700;
+            color: #65676b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .members-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 12px 8px;
+        }
+
+        .members-section {
+            margin-bottom: 16px;
+        }
+
+        .members-section-header {
+            font-size: 12px;
+            font-weight: 700;
+            color: #65676b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 8px 12px;
+            margin-bottom: 4px;
+        }
+
+        .member-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.2s;
+            margin-bottom: 2px;
+        }
+
+        .member-item:hover {
+            background: #f0f2f5;
+        }
+
+        .member-item.offline {
+            opacity: 0.6;
+        }
+
+        .member-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 12px;
+            margin-right: 10px;
+            position: relative;
+        }
+
+        .member-avatar.online::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            width: 12px;
+            height: 12px;
+            background: #44b700;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+        }
+
+        .member-name {
+            font-size: 14px;
+            font-weight: 500;
+            color: #050505;
+        }
+
+        .member-role {
+            font-size: 12px;
+            color: #65676b;
+            text-transform: capitalize;
+        }
+
+        /* ========== SCROLLBAR ========== */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="group-chat-container">
+        <!-- LEFT SIDEBAR - GROUPS -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>💬 DNU Social</h2>
+                <button class="icon-button">🔍</button>
+            </div>
+
+            <div class="groups-list" id="groupsList">
+                <!-- Groups will be loaded here -->
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar" id="currentUserAvatar">U</div>
+                    <div>
+                        <div class="user-name" id="currentUserName">Loading...</div>
+                        <div class="user-status">🟢 Online</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CHAT AREA -->
+        <main class="chat-main">
+            <!-- Chat Header -->
+            <header class="chat-header">
+                <div class="chat-header-left">
+                    <span style="font-size: 24px;">#</span>
+                    <div>
+                        <h3 id="channelName">Select a channel</h3>
+                        <p class="channel-topic" id="channelTopic"></p>
+                    </div>
+                </div>
+                <div class="chat-header-right">
+                    <button class="icon-button" title="Notifications">🔔</button>
+                    <button class="icon-button" title="Pin messages">📌</button>
+                    <button class="icon-button" id="toggleMembersBtn" title="Toggle members">👥</button>
+                    <button class="icon-button" title="More">⋮</button>
+                </div>
+            </header>
+
+            <!-- Messages Area -->
+            <div class="messages-area">
+                <div class="messages-container" id="messagesContainer">
+                    <!-- Messages will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Message Input -->
+            <div class="message-input-container">
+                <button class="icon-button" id="attachBtn">📎</button>
+                <input type="file" id="fileInput" style="display: none;">
+
+                <div class="message-input-wrapper">
+                    <input
+                        type="text"
+                        class="message-input"
+                        id="messageInput"
+                        placeholder="Type a message..."
+                    />
+                    <button class="icon-button" id="emojiBtn">😊</button>
+                </div>
+
+                <button class="send-button" id="sendBtn">➤</button>
+
+                <div class="emoji-picker hidden" id="emojiPicker">
+                    <button data-emoji="😀">😀</button>
+                    <button data-emoji="😂">😂</button>
+                    <button data-emoji="❤️">❤️</button>
+                    <button data-emoji="👍">👍</button>
+                    <button data-emoji="🎉">🎉</button>
+                    <button data-emoji="🔥">🔥</button>
+                    <button data-emoji="💯">💯</button>
+                    <button data-emoji="👏">👏</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- RIGHT SIDEBAR - MEMBERS -->
+        <aside class="members-sidebar" id="membersSidebar">
+            <div class="members-header">👥 Members</div>
+            <div class="members-list">
+                <div class="members-section">
+                    <div class="members-section-header">🟢 Online — 3</div>
+                    <div class="member-item">
+                        <div class="member-avatar online">N</div>
+                        <div>
+                            <div class="member-name">Nguyễn Văn A</div>
+                            <div class="member-role">admin</div>
+                        </div>
+                    </div>
+                    <div class="member-item">
+                        <div class="member-avatar online">T</div>
+                        <div>
+                            <div class="member-name">Trần Thị B</div>
+                            <div class="member-role">member</div>
+                        </div>
+                    </div>
+                    <div class="member-item">
+                        <div class="member-avatar online">L</div>
+                        <div>
+                            <div class="member-name">Lê Văn C</div>
+                            <div class="member-role">member</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="members-section">
+                    <div class="members-section-header">⚫ Offline — 2</div>
+                    <div class="member-item offline">
+                        <div class="member-avatar">P</div>
+                        <div>
+                            <div class="member-name">Phạm Thị D</div>
+                            <div class="member-role">member</div>
+                        </div>
+                    </div>
+                    <div class="member-item offline">
+                        <div class="member-avatar">H</div>
+                        <div>
+                            <div class="member-name">Hoàng Văn E</div>
+                            <div class="member-role">moderator</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script>
+        // Configuration
+        const API_BASE = 'http://localhost:11620';
+        let token = localStorage.getItem('access_token');
+        let currentUser = null;
+        let selectedGroup = null;
+        let ws = null;
+
+        // Sample data for demo (will be replaced with API calls)
+        const sampleGroups = [
+            { id: 1, name: 'DNU General', slug: 'dnu-general', group_type: 'university', icon: '🏫', unread: 3 },
+            { id: 2, name: 'K15 Community', slug: 'k15-community', group_type: 'cohort', icon: '🎓', unread: 0 },
+            { id: 3, name: 'K16 Tech Hub', slug: 'k16-tech-hub', group_type: 'cohort', icon: '💻', unread: 1 },
+            { id: 4, name: 'AI Research Club', slug: 'ai-research-club', group_type: 'club', icon: '🤖', unread: 0 },
+            { id: 5, name: 'Student Support', slug: 'student-support', group_type: 'university', icon: '💬', unread: 0 }
+        ];
+
+        const sampleMessages = [
+            {
+                id: 1,
+                user: { id: 2, full_name: 'Nguyễn Văn A', email: 'vana@example.com' },
+                content: 'Chào mọi người! Có ai biết lịch thi cuối kỳ chưa?',
+                created_at: new Date(Date.now() - 3600000).toISOString(),
+                isMyMessage: false
+            },
+            {
+                id: 2,
+                user: { id: 3, full_name: 'Trần Thị B', email: 'thib@example.com' },
+                content: 'Mình thấy trên trang CTĐT có rồi đó bạn',
+                created_at: new Date(Date.now() - 3000000).toISOString(),
+                isMyMessage: false
+            },
+            {
+                id: 3,
+                user: { id: 1, full_name: 'You', email: 'you@example.com' },
+                content: 'Cảm ơn bạn nhé! Mình vào check thử 😊',
+                created_at: new Date(Date.now() - 2400000).toISOString(),
+                isMyMessage: true,
+                reactions: { '👍': 2, '❤️': 1 }
+            },
+            {
+                id: 4,
+                user: { id: 2, full_name: 'Nguyễn Văn A', email: 'vana@example.com' },
+                content: 'Nhân tiện có ai muốn join nhóm học AI không? Chúng mình đang làm project về NLP',
+                created_at: new Date(Date.now() - 1800000).toISOString(),
+                isMyMessage: false
+            }
+        ];
+
+        // DOM Elements
+        const groupsList = document.getElementById('groupsList');
+        const messagesContainer = document.getElementById('messagesContainer');
+        const messageInput = document.getElementById('messageInput');
+        const sendBtn = document.getElementById('sendBtn');
+        const emojiBtn = document.getElementById('emojiBtn');
+        const emojiPicker = document.getElementById('emojiPicker');
+        const attachBtn = document.getElementById('attachBtn');
+        const fileInput = document.getElementById('fileInput');
+        const membersSidebar = document.getElementById('membersSidebar');
+        const toggleMembersBtn = document.getElementById('toggleMembersBtn');
+        const channelName = document.getElementById('channelName');
+        const channelTopic = document.getElementById('channelTopic');
+
+        // Format time
+        function formatTime(timestamp) {
+            const date = new Date(timestamp);
+            return date.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+        }
+
+        // Load groups
+        function loadGroups() {
+            groupsList.innerHTML = '';
+            sampleGroups.forEach(group => {
+                const groupEl = document.createElement('div');
+                groupEl.className = 'group-item';
+                groupEl.innerHTML = `
+                    <div class="group-icon">
+                        <span>${group.icon}</span>
+                    </div>
+                    <div class="group-info">
+                        <div class="group-name">${group.name}</div>
+                        <div class="group-type">${group.group_type}</div>
+                    </div>
+                    ${group.unread > 0 ? `<div class="unread-badge">${group.unread}</div>` : ''}
+                `;
+                groupEl.addEventListener('click', () => selectGroup(group));
+                groupsList.appendChild(groupEl);
+            });
+
+            // Auto-select first group
+            if (sampleGroups.length > 0) {
+                selectGroup(sampleGroups[0]);
+            }
+        }
+
+        // Select group
+        function selectGroup(group) {
+            selectedGroup = group;
+            
+            // Update active state
+            document.querySelectorAll('.group-item').forEach(el => el.classList.remove('active'));
+            event.currentTarget?.classList.add('active');
+
+            // Update header
+            channelName.textContent = group.name;
+            channelTopic.textContent = `${group.group_type} channel`;
+
+            // Load messages
+            loadMessages();
+
+            // Update input placeholder
+            messageInput.placeholder = `Message #${group.name}`;
+        }
+
+        // Load messages
+        function loadMessages() {
+            messagesContainer.innerHTML = '';
+            let lastUserId = null;
+
+            sampleMessages.forEach(msg => {
+                const messageEl = document.createElement('div');
+                messageEl.className = `message ${msg.isMyMessage ? 'my-message' : 'other-message'}`;
+                
+                const showAvatar = !msg.isMyMessage && msg.user.id !== lastUserId;
+                
+                let html = '';
+                
+                if (!msg.isMyMessage && showAvatar) {
+                    html += `<div class="message-avatar">${msg.user.full_name.charAt(0).toUpperCase()}</div>`;
+                }
+
+                html += '<div class="message-content">';
+                
+                if (!msg.isMyMessage && showAvatar) {
+                    html += `
+                        <div class="message-header">
+                            <span class="message-author">${msg.user.full_name}</span>
+                            <span class="message-time">${formatTime(msg.created_at)}</span>
+                        </div>
+                    `;
+                }
+
+                html += `
+                    <div class="message-bubble">
+                        <p>${msg.content}</p>
+                    </div>
+                `;
+
+                if (msg.reactions) {
+                    html += '<div class="message-reactions">';
+                    Object.entries(msg.reactions).forEach(([emoji, count]) => {
+                        html += `<button class="reaction">${emoji} ${count}</button>`;
+                    });
+                    html += '</div>';
+                }
+
+                if (msg.isMyMessage) {
+                    html += `<span class="message-time-right">${formatTime(msg.created_at)}</span>`;
+                }
+
+                html += '</div>';
+                
+                messageEl.innerHTML = html;
+                messagesContainer.appendChild(messageEl);
+                
+                lastUserId = msg.user.id;
+            });
+
+            // Scroll to bottom
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        // Send message
+        function sendMessage() {
+            const content = messageInput.value.trim();
+            if (!content) return;
+
+            const newMessage = {
+                id: Date.now(),
+                user: { id: 1, full_name: 'You', email: 'you@example.com' },
+                content: content,
+                created_at: new Date().toISOString(),
+                isMyMessage: true
+            };
+
+            sampleMessages.push(newMessage);
+            loadMessages();
+            messageInput.value = '';
+        }
+
+        // Event listeners
+        sendBtn.addEventListener('click', sendMessage);
+        messageInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        emojiBtn.addEventListener('click', () => {
+            emojiPicker.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#emojiPicker button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const emoji = btn.getAttribute('data-emoji');
+                messageInput.value += emoji;
+                emojiPicker.classList.add('hidden');
+                messageInput.focus();
+            });
+        });
+
+        attachBtn.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                console.log('File selected:', file.name);
+                alert(`File selected: ${file.name}`);
+            }
+        });
+
+        toggleMembersBtn.addEventListener('click', () => {
+            membersSidebar.classList.toggle('hidden');
+        });
+
+        // Hide emoji picker when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!emojiBtn.contains(e.target) && !emojiPicker.contains(e.target)) {
+                emojiPicker.classList.add('hidden');
+            }
+        });
+
+        // Initialize
+        document.getElementById('currentUserName').textContent = 'Demo User';
+        document.getElementById('currentUserAvatar').textContent = 'D';
+        loadGroups();
+    </script>
+</body>
+</html>

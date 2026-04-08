@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "name": "routing_keyword_benchmark",
+    "version": "1.0",
+    "description": "Deterministic benchmark cases aligned with RouterAgent keyword routing",
+    "language": "vi"
+  },
+  "cases": [
+    {"id": "RB-001", "query": "Cho em upload file tai lieu Python", "expected_agent": "rag"},
+    {"id": "RB-002", "query": "Quy che hoc vu nam 2026 la gi", "expected_agent": "rag"},
+    {"id": "RB-003", "query": "Tim tai lieu ve thuat toan", "expected_agent": "rag"},
+
+    {"id": "RB-004", "query": "Lam sao de dang ky mon hoc", "expected_agent": "academic"},
+    {"id": "RB-005", "query": "Mon nay co tien quyet gi khong", "expected_agent": "academic"},
+    {"id": "RB-006", "query": "Toi con thieu bao nhieu tin chi de tot nghiep", "expected_agent": "academic"},
+
+    {"id": "RB-007", "query": "GPA cua toi hien tai la bao nhieu", "expected_agent": "analytics"},
+    {"id": "RB-008", "query": "Phan tich ket qua hoc tap ky nay", "expected_agent": "analytics"},
+    {"id": "RB-009", "query": "Du doan nguy co rot mon cua toi", "expected_agent": "analytics"},
+
+    {"id": "RB-010", "query": "Cho toi xem tkb tuan nay", "expected_agent": "schedule"},
+    {"id": "RB-011", "query": "Kiem tra trung lich giua hai mon", "expected_agent": "schedule"},
+    {"id": "RB-012", "query": "Lich thi cuoi ky cua toi", "expected_agent": "schedule"},
+
+    {"id": "RB-013", "query": "Thiet ke slide bai giang OOP", "expected_agent": "content"},
+    {"id": "RB-014", "query": "Soan giao an cho buoi hoc tuan nay", "expected_agent": "content"},
+    {"id": "RB-015", "query": "Tao hoc lieu va noi dung bai giang", "expected_agent": "content"},
+
+    {"id": "RB-016", "query": "Tao de thi giua ky mon CSDL", "expected_agent": "assessment"},
+    {"id": "RB-017", "query": "Sinh cau hoi trac nghiem Python", "expected_agent": "assessment"},
+    {"id": "RB-018", "query": "Xay dung rubric cham diem cho bai tap", "expected_agent": "assessment"},
+
+    {"id": "RB-019", "query": "Phan tich hieu qua lop hoc hoc ky nay", "expected_agent": "class_insights"},
+    {"id": "RB-020", "query": "Thong ke muc do tuong tac trong lop", "expected_agent": "class_insights"},
+    {"id": "RB-021", "query": "Danh gia cohort sinh vien can ho tro", "expected_agent": "class_insights"},
+
+    {"id": "RB-022", "query": "Xin chao ban", "expected_agent": "general"},
+    {"id": "RB-023", "query": "Cam on ban da ho tro", "expected_agent": "general"},
+    {"id": "RB-024", "query": "Hen gap lai", "expected_agent": "general"},
+
+    {"id": "RB-025", "query": "Tao nhom zalo moi cho lop K19", "expected_agent": "zalo_agent"},
+    {"id": "RB-026", "query": "Them sinh vien vao nhom zalo lop", "expected_agent": "zalo_agent"},
+    {"id": "RB-027", "query": "Dat deadline nhom va lich nhom cho tuan toi", "expected_agent": "zalo_agent"}
+  ]
+}

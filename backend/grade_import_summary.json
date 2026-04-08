@@ -1,0 +1,13 @@
+{
+  "total_students": 2053,
+  "total_courses": 255,
+  "total_enrollments": 58849,
+  "total_grades": 58849,
+  "total_terms": 31,
+  "total_sections": 276,
+  "avg_enrollments_per_student": 28.7,
+  "avg_score_10": 7.57,
+  "passed_count": 56114,
+  "failed_count": 2735,
+  "pass_rate": 95.4
+}

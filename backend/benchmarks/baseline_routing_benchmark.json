@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-03-28T15:30:00+00:00",
+  "description": "Baseline snapshot for routing keyword benchmark regression checks",
+  "total_cases": 27,
+  "accuracy": 1.0,
+  "coverage": 1.0,
+  "p95_latency_ms": 0.027127,
+  "notes": [
+    "Generated after accent-insensitive keyword matching and class_insights keyword improvements.",
+    "Used by quality_gate.py for accuracy/coverage regression checks in CI."
+  ]
+}
