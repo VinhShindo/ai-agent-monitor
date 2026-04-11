@@ -4,6 +4,11 @@
 
 ---
 
+## Tổng quan hệ thống
+<img width="1590" height="859" alt="image" src="https://github.com/user-attachments/assets/0d7e1b28-869b-4aca-8cb5-98270e258f24" />
+
+---
+
 ## 🌟 Tổng quan Dự án
 
 Dự án cung cấp một hệ thống quản lý học tập và lịch trình cho sinh viên, giảng viên và cố vấn học tập, được hỗ trợ đắc lực bởi một hệ thống AI Multi-Agent. AI có khả năng quản lý mục tiêu tự động, nhận diện rủi ro từ kết quả học tập, đưa ra các gợi ý chủ động, ghi nhớ ngữ cảnh trò chuyện, cũng như làm việc liên tục 24/7 để hỗ trợ người dùng.
